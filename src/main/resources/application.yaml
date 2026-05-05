@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: tiendita
+  profiles:
+    active: dev # Cambia a 'Developer', 'Production' segun corresponda
+
